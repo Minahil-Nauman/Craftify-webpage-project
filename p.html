@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Products | CRAFTIFY</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff8fa;
+    color: #543b45;
+}
+
+/* Header */
+header {
+    background-color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #543b45;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #543b45;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #d95787;
+}
+
+/* Page Heading */
+.page-heading {
+    text-align: center;
+    padding: 55px 20px;
+    background-color: #fbe3eb;
+}
+
+.page-heading h1 {
+    font-family: Georgia, serif;
+    color: #84334f;
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.page-heading p {
+    font-size: 17px;
+}
+
+/* Product Sections */
+.product-section {
+    padding: 55px 8%;
+}
+
+.product-section h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: bold;
+    color: #84334f;
+    margin-bottom: 35px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* Product Cards */
+.product-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    color: #8e3c5d;
+    padding: 18px 10px 8px;
+    font-size: 19px;
+}
+
+.product-card .price {
+    color: #543b45;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 0 10px 18px;
+}
+
+/* Footer */
+footer {
+    background-color: #8e3c5d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading h1 {
+        font-size: 38px;
+    }
+
+    .product-section h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">CRAFTIFY.</div>
+
+  <nav>
+          <a href="index.html#home">Home</a>
+          <a href="index.html#categories">Categories</a>
+            <a href="p.html">Shop</a>
+           <a href="about.html">About Us</a>
+           <a href="contact.html">Contact Us</a>
+        </nav>
+
+
+
+   </header>
+
+<!-- Page Heading -->
+<section class="page-heading">
+    <h1>Our Handmade Collection</h1>
+    <p>Explore our beautiful handmade creations, made with love.</p>
+</section>
+
+<!-- Crochet Products -->
+<section class="product-section" id="crochet">
+    <h2>Our Crochet Collection</h2>
+
+    <div class="product-container">
+        <div class="product-card">
+            <img src="crochetbag.jpg" alt="Crochet Star Bag">
+           <h3><a href="your-detail-page.html.html">Crochet Star Bag</a></h3>
+
+            <p class="price">Price: 1100</p>
+        </div>
+
+        <div class="product-card">
+            <img src="gloves.jpg" alt="Crochet Gloves">
+            <h3>Crochet Gloves</h3>
+            <p class="price">Price: 900</p>
+        </div>
+
+        <div class="product-card">
+            <img src="crochetflowerboquet.jpg" alt="Crochet Flower Bouquet">
+            <h3>Crochet Flower Bouquet</h3>
+            <p class="price">Price: 1300</p>
+        </div>
+
+        <div class="product-card">
+            <img src="crochetkeychains.jpg" alt="Crochet Keychains">
+            <h3>Crochet Keychains</h3>
+            <p class="price">Price: 500</p>
+        </div>
+
+        <div class="product-card">
+            <img src="crochetsweater.jpg" alt="Crochet Sweater">
+            <h3>Crochet Sweater</h3>
+            <p class="price">Price: 1500</p>
+        </div>
+
+        <div class="product-card">
+            <img src="crochetteddybear.jpg" alt="Crochet Teddy Bear">
+            <h3>Crochet Teddy Bear</h3>
+            <p class="price">Price: 800</p>
+        </div>
+
+        <div class="product-card">
+            <img src="butterflysweater.jpg" alt="Crochet Butterfly Sweater">
+            <h3>Crochet Butterfly Sweater</h3>
+            <p class="price">Price: 1600</p>
+        </div>
+
+        <div class="product-card">
+            <img src="crochetbagg.jpg" alt="Crochet Bag">
+            <h3>Crochet Bag</h3>
+            <p class="price">Price: 1600</p>
+        </div>
+
+        <div class="product-card">
+            <img src="roomdecor.jpg" alt="Crochet Room Decor">
+            <h3>Crochet Room Decor</h3>
+            <p class="price">Price: 2000</p>
+        </div>
+    </div>
+</section>
+
+<!-- Jewellery Products -->
+<section class="product-section" id="jewellery">
+    <h2>Our Jewellery Collection</h2>
+
+    <div class="product-container">
+        <div class="product-card">
+            <img src="bbracelet.jpg" alt="Beaded Bracelet">
+            <h3>Beaded Bracelet</h3>
+            <p class="price">Price: 500</p>
+        </div>
+
+        <div class="product-card">
+            <img src="bearings.jpg" alt="Butterfly Earrings">
+            <h3>Butterfly Earrings</h3>
+            <p class="price">Price: 700</p>
+        </div>
+
+        <div class="product-card">
+            <img src="rings.jpg" alt="Rings">
+            <h3>Rings</h3>
+            <p class="price">Price: 600</p>
+        </div>
+
+        <div class="product-card">
+            <img src="necklace.jpg" alt="Necklace">
+            <h3>Necklace</h3>
+            <p class="price">Price: 1000</p>
+        </div>
+
+        <div class="product-card">
+            <img src="bracelets.jpg" alt="Set of Bracelets">
+            <h3>Set of Bracelets</h3>
+            <p class="price">Price: 1500</p>
+        </div>
+
+        <div class="product-card">
+            <img src="watch.jpg" alt="Beautiful Wrist Watch">
+            <h3>Beautiful Wrist Watch</h3>
+            <p class="price">Price: 1200</p>
+        </div>
+
+        <div class="product-card">
+            <img src="handbracelet.jpg" alt="Hand and Earring Bracelet">
+            <h3>Hand and Earring Bracelet</h3>
+            <p class="price">Price: 900</p>
+        </div>
+
+        <div class="product-card">
+            <img src="set.jpg" alt="Necklace and Earring Set">
+            <h3>Necklace and Ring Set</h3>
+            <p class="price">Price: 2000</p>
+        </div>
+
+        <div class="product-card">
+            <img src="soearing.jpg" alt="Set of Earrings">
+            <h3>Set of Earrings</h3>
+            <p class="price">Price: 700</p>
+        </div>
+    </div>
+</section>
+
+<!-- Embroidery Products -->
+<section class="product-section" id="embroidery">
+    <h2>Our Embroidery Collection</h2>
+
+    <div class="product-container">
+        <div class="product-card">
+            <img src="cushioncovers.jpg" alt="Cushion Cover">
+            <h3>Cushion Cover</h3>
+            <p class="price">Price: 2000</p>
+        </div>
+
+        <div class="product-card">
+            <img src="mark.jpg" alt="Bookmark">
+            <h3>Bookmark</h3>
+            <p class="price">Price: 700</p>
+        </div>
+
+        <div class="product-card">
+            <img src="shawls.jpg" alt="Maroon Kashmiri Shawl">
+            <h3>Mahroon Kashmiri shawl</h3>
+            <p class="price">Price: 3000</p>
+        </div>
+
+        <div class="product-card">
+            <img src="shoes.jpg" alt="Shoes">
+            <h3>Shoes</h3>
+            <p class="price">Price: 2700</p>
+        </div>
+
+        <div class="product-card">
+            <img src="pant.jpg" alt="Pant">
+            <h3>Embroidery Pant</h3>
+            <p class="price">Price: 3500</p>
+        </div>
+
+        <div class="product-card">
+            <img src="bag.jpg" alt="Pouch Case">
+            <h3>Pouch Case</h3>
+            <p class="price">Price: 1500</p>
+        </div>
+
+        <div class="product-card">
+            <img src="hanging.jpg" alt="Hanging">
+            <h3>Hanging</h3>
+            <p class="price">Price: 1000</p>
+        </div>
+
+        <div class="product-card">
+            <img src="bagg.jpg" alt="Bag">
+            <h3>Bag</h3>
+            <p class="price">Price: 1100</p>
+        </div>
+
+        <div class="product-card">
+            <img src="ms.jpg" alt="Mahroon Sweater">
+            <h3>Mahroon Sweater</h3>
+            <p class="price">Price: 4000</p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>CRAFTIFY. | Handmade with Love.</p>
+    <p>© 2026 CRAFTIFY. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
